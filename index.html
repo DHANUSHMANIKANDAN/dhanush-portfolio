@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dhanush M. — Full Stack, React &amp; Python Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Dhanush M., a Full Stack Developer, React Developer, and Python Developer from Tamil Nadu, India. B.Tech in Artificial Intelligence and Machine Learning (2025)."
+    />
+    <meta
+      name="keywords"
+      content="Dhanush M, Full Stack Developer, React Developer, Python Developer, Django, FastAPI, AI, Machine Learning, Portfolio, Tamil Nadu, India"
+    />
+    <meta name="author" content="Dhanush M." />
+    <meta name="theme-color" content="#080405" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Dhanush M. — Full Stack, React & Python Developer" />
+    <meta
+      property="og:description"
+      content="Building modern, scalable and user-friendly digital experiences. Explore projects in AI, React, FastAPI, Django, and Machine Learning."
+    />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Dhanush M. — Full Stack, React & Python Developer" />
+    <meta
+      name="twitter:description"
+      content="Building modern, scalable and user-friendly digital experiences."
+    />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var isDark = saved ? saved === 'dark' : true;
+          document.documentElement.classList.toggle('dark', isDark);
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[var(--bg)] text-[var(--fg)] antialiased selection:bg-[var(--accent-soft)] selection:text-[var(--fg)]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
